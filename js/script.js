@@ -1,4 +1,3 @@
-// Interação 1: Abrir e fechar o modal de Selos
 const btnSelos = document.getElementById("btn-selos");
 const modalSelos = document.getElementById("modal-selos");
 const fecharSelos = document.getElementById("fechar-selos");
@@ -12,7 +11,6 @@ fecharSelos.addEventListener("click", function () {
   modalSelos.style.display = "none";
 });
 
-// Interação 2: Abrir, calcular e fechar o Simulador de Triagem
 const btnAcessar = document.getElementById("btn-acessar");
 const modalTriagem = document.getElementById("modal-triagem");
 const fecharTriagem = document.getElementById("fechar-triagem");
